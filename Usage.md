@@ -1,7 +1,7 @@
 There are two main functions that you need to know about to use TabTalk.
 
 # `TabTalk.setCallback( function )`
-Sets the callback for when we receive a message from another tab. The function takes one argument, which is a message object containing: 
+Sets the callback for when we receive a message from another tab. The callback function takes one argument, which is a message object containing: 
 * timestamp: the timestamp it was sent at
 * from: a random identifier for the tab it came from 
 * message: the data from the tab
